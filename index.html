@@ -1,0 +1,57 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+        <a-assets>
+            <img id="pared" src="./assets/img/wall-1475318_640.jpg">
+            <img src="./assets/img/img_falsa-pared-piedra.jpg" alt="" id="exterior">
+            <img id="suelo" src="./assets/img/carpet-612818_640.jpg" >
+            <img id="techo" src="./assets/img/roof-4462171_640.jpg">
+            <img src="./assets/img/1000_F_99143619_zkJqjCs5NjwROcMly1DcjxpGoZEUuMPj.jpg"  id="puerta">
+            <img src="./assets/img/cielo.jpg" alt="" id="cielo">
+        </a-assets>
+        
+      <a-entity camera position="0 0 20" look-controls wasd-controls></a-entity>
+
+      <!-- Luces -->
+      <a-light type="ambient" color="#ccc"></a-light>
+      <a-light type="point" intensity="1.5" position="0 3 5"></a-light>
+
+      <!-- Suelo y paredes -->
+      <a-plane position="0 -5 -5" rotation="-90 0 0" width="20" height="20" color="#ccc"></a-plane>
+      <a-plane position="0 -5 -5" rotation="-90 0 0" width="50" height="50" color="#gray"></a-plane>
+      <a-box position="0 5 -5" rotation="-90 0 0" depth="0.2" height="20" width="20" color="#ffffff"></a-box>
+      <a-box position="0 0 -15" depth="0.2" height="10" width="20" color="#ffffff"></a-box>
+      <a-box position="10 0 -5" rotation="0 90 0" depth="0.2" height="10" width="20" color="#ffffff"></a-box>
+      <a-box position="-10 0 -5" rotation="0 90 0" depth="0.2" height="10" width="20" color="#ffffff"></a-box>
+      <a-box position="0 0 5" depth="0.2" height="10" width="20" color="#ffffff"></a-box>
+      <a-box position="7.5 -3.9 -7" depth="7" height="2" width="4" color="red"></a-box>
+      <a-box position="7.5 -2.8 -9.5" depth="2" height="0.3" width="4" color="white"></a-box>
+
+      
+      <a-sky src="#cielo"></a-sky>
+
+      <!-- paredes -->
+        <a-image position="0 -4.9 -4.9" rotation="-90 0 0" src="#suelo" width="20" height="20"></a-image>
+        <a-image position="0 4.9 -4.9" rotation="-90 0 0" src="#techo" width="20" height="20"></a-image>
+        <a-image position="0 0 -14.9" src="#pared" width="20" height="10"></a-image>
+        <a-image position="0 0 4.9" src="#pared" width="20" height="10"></a-image>
+        <a-image position="0 0 5.1" src="#puerta" width="20" height="10"></a-image>
+        <a-image position="9.9 0 -4.9" rotation="0 90 0 "src="#pared" width="20" height="10"></a-image>
+        <a-image position="-9.9 0 -4.9" rotation="0 90 0" src="#pared" width="20" height="10"></a-image>
+        <a-image position="10.1 0 -5.1" rotation="0 90 0 "src="#exterior" width="20" height="10"></a-image>
+        <a-image position="-10.1 0 -5.1" rotation="0 90 0 "src="#exterior" width="20" height="10"></a-image>
+        <a-image position="0 0 -15.1" src="#exterior" width="20" height="10"></a-image>
+        
+      <!-- Audios -->
+      <a-entity camera look-controls wasd-controls position="0 1.6 4">
+        <a-entity cursor="rayOrigin: mouse" position="0 0 -1">
+
+        </a-entity>
+      </a-entity>
+    </a-scene>
+  </body>
+</html>
+
